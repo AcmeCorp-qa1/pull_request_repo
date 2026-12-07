@@ -3,6 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "minimatch": "^5.0.0"
+    "minimatch": "^9.0.5"
   }
 }
